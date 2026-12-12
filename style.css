@@ -1,0 +1,9 @@
+*{
+  max-width: 1500px;
+    margin: 0;
+}
+.w{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
